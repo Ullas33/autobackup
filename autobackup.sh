@@ -30,4 +30,11 @@ echo "just specify your path and your backup file will be created automaticlly"
 
 
 echo "new line added"
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
+
+echo "no errors are found"
+
+
 >>>>>>> Stashed changes
