@@ -22,3 +22,12 @@ else
 echo "error occured"
 
 fi
+<<<<<<< Updated upstream
+=======
+
+
+echo "just specify your path and your backup file will be created automaticlly"
+
+
+echo "new line added"
+>>>>>>> Stashed changes
