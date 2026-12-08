@@ -22,3 +22,7 @@ else
 echo "error occured"
 
 fi
+
+
+echo "just specify your path and your backup file will be created automaticlly"
+
